@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DIPESH ROY</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f6fb;
+}
+
+/* Header */
+
+header{
+background:#002b5c;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* Logo Animation */
+
+.logo{
+font-size:24px;
+font-weight:bold;
+position:relative;
+animation:moveText 6s linear infinite;
+}
+
+@keyframes moveText{
+0%{left:0;}
+50%{left:180px;}
+100%{left:0;}
+}
+
+/* Navigation */
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-size:16px;
+}
+
+/* Dropdown */
+
+.dropdown{
+position:relative;
+display:inline-block;
+}
+
+.dropbtn{
+color:white;
+text-decoration:none;
+margin:0 15px;
+cursor:pointer;
+}
+
+.dropdown-content{
+display:none;
+position:absolute;
+background:white;
+min-width:250px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+z-index:1;
+}
+
+.dropdown-content a{
+color:black;
+padding:10px;
+display:block;
+text-decoration:none;
+}
+
+.dropdown-content a:hover{
+background:#f1f1f1;
+}
+
+.dropdown:hover .dropdown-content{
+display:block;
+}
+
+/* Section Title */
+
+.section-title{
+text-align:center;
+margin-top:40px;
+font-size:30px;
+color:#002b5c;
+}
+
+/* Grid Layout */
+
+.grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+padding:30px;
+gap:25px;
+}
+
+/* Card */
+
+.card{
+width:260px;
+background:white;
+border-radius:10px;
+padding:25px;
+text-align:center;
+box-shadow:0 5px 12px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Course Logo */
+
+.course-logo{
+width:60px;
+height:60px;
+margin-bottom:10px;
+}
+
+/* Button */
+
+.btn{
+display:block;
+margin-top:10px;
+padding:10px;
+background:#002b5c;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-size:14px;
+}
+
+.btn:hover{
+background:#0046a5;
+}
+
+/* Footer */
+
+footer{
+background:#002b5c;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DIPESH ROY</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="admission.html">Admission</a>
+<a href="online.html">Online</a>
+
+<div class="dropdown">
+<span class="dropbtn">Courses ▼</span>
+
+<div class="dropdown-content">
+<a href="basic-computer.html">Basic Computer - 3 Months</a>
+<a href="ms-office.html">Data Entry Operator (UTKARSHA BANGLA) - 3 Months</a>
+<a href="cca.html">Certificate in Computer Application - 3 Months</a>
+<a href="dca.html">Diploma in Computer Application - 6 Months</a>
+<a href="tally.html">Certificate in Tally Prime with GST - 3 Months</a>
+<a href="tally-diploma.html">Diploma in Tally Prime with GST - 6 Months</a>
+</div>
+
+</div>
+
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+
+<h2 class="section-title">Our Popular Courses</h2>
+
+<div class="grid">
+
+<!-- Basic Computer -->
+
+<div class="card">
+
+<img src="bca.png" class="course-logo">
+
+<h3>Basic Computer - 3 Months</h3>
+
+<p>Learn computer fundamentals</p>
+
+<a href="msword.pdf" class="btn" target="_blank">Download PDF</a>
+<a href="computer.pdf" class="btn" target="_blank">Download PDF</a>
+<a href="Ctrl.pdf" class="btn" target="_blank">Download PDF</a>
+<a href="msmcq.pdf" class="btn" target="_blank">Download PDF</a>
+
+<a href="https://youtu.be/MGH7ZSKYPCA" class="btn" target="_blank">Watch Video</a>
+
+</div>
+
+
+<!-- Data Entry -->
+
+<div class="card">
+
+<img src="deo.png" class="course-logo">
+
+<h3>Data Entry Operator - 3 Months</h3>
+
+<p>Word, Excel, PowerPoint</p>
+
+<a href="msword.pdf" class="btn" target="_blank">Download PDF</a>
+
+<a href="https://youtu.be/MGH7ZSKYPCA" class="btn" target="_blank">Watch Video</a>
+
+</div>
+
+
+<!-- CCA -->
+
+<div class="card">
+
+<img src="cca.png" class="course-logo">
+
+<h3>Certificate in Computer Application - 3 Months</h3>
+
+<p>Word, Excel, PowerPoint</p>
+
+<a href="msword.pdf" class="btn" target="_blank">Download PDF</a>
+
+<a href="https://youtu.be/MGH7ZSKYPCA" class="btn" target="_blank">Watch Video</a>
+
+</div>
+
+
+<!-- DCA -->
+
+<div class="card">
+
+<img src="dca.png" class="course-logo">
+
+<h3>Diploma in Computer Application - 6 Months</h3>
+
+<p>Word, Excel, PowerPoint</p>
+<p>HTML, Java, Photoshop, Paint</p>
+
+<a href="msword.pdf" class="btn" target="_blank">Download PDF</a>
+
+<a href="https://youtu.be/MGH7ZSKYPCA" class="btn" target="_blank">Watch Video</a>
+
+</div>
+
+
+<!-- Tally Certificate -->
+
+<div class="card">
+
+<img src="tally.jpeg" class="course-logo">
+
+<h3>Certificate in Tally Prime with GST - 3 Months</h3>
+
+<p>Professional Accounting</p>
+
+<a href="pdf/ms-office.pdf" class="btn" target="_blank">Download PDF</a>
+
+<a href="https://youtu.be/MGH7ZSKYPCA" class="btn" target="_blank">Watch Video</a>
+
+</div>
+
+
+<!-- Tally Diploma -->
+
+<div class="card">
+
+<img src="tally.jpeg" class="course-logo">
+
+<h3>Diploma in Tally Prime with GST - 6 Months</h3>
+
+<p>Professional Accounting, Word, Excel</p>
+
+<a href="pdf/tally.pdf" class="btn" target="_blank">Download PDF</a>
+
+<a href="https://youtu.be/MGH7ZSKYPCA" class="btn" target="_blank">Watch Video</a>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<p>© 2026 DIPESH ROY | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DIPESH ROY</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+/* HEADER */
+
+header{
+background:#002b5c;
+color:white;
+padding:15px 25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* LOGO */
+
+.logo{
+font-size:24px;
+font-weight:bold;
+animation:moveText 6s linear infinite;
+}
+
+@keyframes moveText{
+0%{transform:translateX(0);}
+50%{transform:translateX(150px);}
+100%{transform:translateX(0);}
+}
+
+/* NAVIGATION */
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+font-size:16px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* HERO */
+
+.hero{
+height:80vh;
+background-image:url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:blue;
+}
+
+/* PROFILE IMAGE */
+
+.image-box{
+position:relative;
+display:inline-block;
+margin-bottom:20px;
+}
+
+.hero-img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+position:relative;
+z-index:2;
+}
+
+/* ROTATING BORDER */
+
+.image-box::before{
+content:"";
+position:absolute;
+top:-8px;
+left:-8px;
+right:-8px;
+bottom:-8px;
+border-radius:50%;
+background:conic-gradient(red,yellow,lime,cyan,blue,magenta,red);
+z-index:1;
+animation:spin 3s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* HERO TYPING */
+
+.hero h1{
+font-size:42px;
+white-space:nowrap;
+overflow:hidden;
+width:0;
+margin:auto;
+animation:typing1 4s steps(35,end) forwards;
+}
+
+.hero p{
+font-size:20px;
+margin-top:10px;
+white-space:nowrap;
+overflow:hidden;
+width:0;
+margin:auto;
+animation:typing2 6s steps(60,end) forwards;
+animation-delay:4s;
+}
+
+@keyframes typing1{
+from{width:0}
+to{width:100%}
+}
+
+@keyframes typing2{
+from{width:0}
+to{width:100%}
+}
+
+/* NOTICE BOARD */
+
+.notice-board{
+position:fixed;
+right:20px;
+top:120px;
+width:270px;
+background:white;
+border:2px solid #002b5c;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+overflow:hidden;
+}
+
+.notice-board h3{
+background:#002b5c;
+color:white;
+padding:10px;
+margin:0;
+text-align:center;
+}
+
+/* NOTICE CONTENT */
+
+.notice-content{
+height:180px;
+overflow:hidden;
+position:relative;
+}
+
+.notice-content ul{
+position:absolute;
+width:100%;
+padding:10px;
+margin:0;
+list-style:none;
+animation:scrollNotice 12s linear infinite;
+}
+
+.notice-content:hover ul{
+animation-play-state:paused;
+}
+
+.notice-content li{
+padding:8px 5px;
+border-bottom:1px solid #ddd;
+font-size:14px;
+position:relative;
+padding-left:22px;
+}
+
+.notice-content li::before{
+content:"";
+width:8px;
+height:8px;
+background:green;
+border-radius:50%;
+position:absolute;
+left:5px;
+top:12px;
+}
+
+.notice-content a{
+text-decoration:none;
+color:black;
+}
+
+.notice-content a:hover{
+color:blue;
+}
+
+/* NEW BADGE */
+
+.new{
+background:green;
+color:white;
+font-size:11px;
+padding:2px 6px;
+border-radius:4px;
+margin-left:6px;
+font-weight:bold;
+display:inline-block;
+animation:newAnimation 1s infinite;
+}
+
+@keyframes newAnimation{
+0%{opacity:0; transform:translateY(-8px);}
+50%{opacity:1; transform:translateY(0);}
+100%{opacity:0; transform:translateY(8px);}
+}
+
+/* NOTICE SCROLL */
+
+@keyframes scrollNotice{
+0%{top:100%;}
+100%{top:-100%;}
+}
+
+/* FOOTER */
+
+footer{
+background:#002b5c;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DIPESH ROY</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="online.html">Online</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<div class="image-box">
+<img src="dipesh.png" class="hero-img" alt="Dipesh Roy">
+</div>
+
+<h1>WELCOME TO DIPESH ROY WEB PAGE</h1>
+
+<p>Best Coaching Center for Computer & All Type Online Work Done Here</p>
+
+</div>
+
+</section>
+
+<!-- NOTICE BOARD -->
+
+<div class="notice-board">
+
+<h3>Notice Board</h3>
+
+<div class="notice-content">
+
+<ul>
+
+<li data-date="2026-03-10">
+<a href="#">Awareness Camp for West Bengal Students Credit Card</a>
+<span class="new">NEW</span>
+</li>
+
+<li data-date="2026-03-09">
+<a href="#">Rabindra Jayanti Celebrations</a>
+<span class="new">NEW</span>
+</li>
+
+<li data-date="2026-02-25">
+<a href="#">MS Office Admission Open</a>
+<span class="new">NEW</span>
+</li>
+
+<li data-date="2026-02-20">
+<a href="#">Tally with GST New Batch</a>
+<span class="new">NEW</span>
+</li>
+
+<li data-date="2026-02-10">
+<a href="#">Online Work Available</a>
+<span class="new">NEW</span>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+<p>Go to Next Page</p>
+</footer>
+
+<script>
+
+const notices=document.querySelectorAll(".notice-content li");
+
+notices.forEach(function(item){
+
+let noticeDate=new Date(item.getAttribute("data-date"));
+let today=new Date();
+
+let diff=(today-noticeDate)/(1000*60*60*24);
+
+if(diff>7){
+
+let badge=item.querySelector(".new");
+
+if(badge){
+badge.style.display="none";
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

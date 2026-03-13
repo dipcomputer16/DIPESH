@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admission Form - DIPESH EDUCOM</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f5f5f5;
+margin:0;
+}
+
+/* Header */
+
+header{
+background:#002b5c;
+color:white;
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+/* Logo */
+
+.logo{
+position:absolute;
+left:20px;
+font-size:22px;
+font-weight:bold;
+animation:logoMove 3s linear infinite;
+}
+
+/* Logo Animation */
+
+@keyframes logoMove{
+0%{transform:translateX(0);}
+50%{transform:translateX(40px);}
+100%{transform:translateX(0);}
+}
+
+/* Header Title */
+
+.header-title{
+font-size:24px;
+font-weight:bold;
+}
+
+/* Form */
+
+.container{
+width:400px;
+background:white;
+margin:50px auto;
+padding:30px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#002b5c;
+color:white;
+font-size:16px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#004080;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DIPESH ROY</div>
+
+<div class="header-title">Admission Form</div>
+
+</header>
+
+<div class="container">
+
+<form action="https://formsubmit.co/dipesroy004@gmail.com" method="POST">
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>C/O Name</label>
+<input type="text" placeholder="Enter C/O name" required>
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter mobile number" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label>Select Course</label>
+
+<select>
+<option>Basic Computer - 3 Months</option>
+<option>Data Entry Operator With DTP (UTKARSHA BANGLA) - 3 Months</option>
+<option>Certificate in computer application - 3 Months</option>
+<option>Diploma in computer application - 6 Months</option>
+<option>Certificate in tally prime with GST - 3 Months</option>
+<option>Diploma in tally prime with GST - 6 Months</option>
+<option>Spoken English</option>
+</select>
+
+<label>Address</label>
+<input type="text" placeholder="Enter address">
+
+<button type="submit">Submit Admission</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
